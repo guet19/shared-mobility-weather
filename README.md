@@ -1,5 +1,7 @@
 # Wetter und Shared Mobility in Schweizer Städten
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=swiss-shared-rides)
+
 **Forschungsfrage:** Wie stark beeinflusst das Wetter die Nutzung von Sharing-Velos, E-Bikes und E-Scootern, und unterscheidet sich dieser Effekt zwischen Schweizer Städten und Fahrzeugtypen?
 
 Gruppenprojekt im Modul Data Analytics (ZHAW, 3DA-WIN).
